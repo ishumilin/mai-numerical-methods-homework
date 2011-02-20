@@ -1,0 +1,200 @@
+(* Content-type: application/mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 7.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       145,          7]
+NotebookDataLength[      5822,        191]
+NotebookOptionsPosition[      5451,        175]
+NotebookOutlinePosition[      5794,        190]
+CellTagsIndexPosition[      5751,        187]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{
+   SubscriptBox["x", "0"], "=", 
+   RowBox[{"-", "8"}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   SubscriptBox["x", "1"], "=", "12"}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   SubscriptBox["x", "N"], "=", "20"}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"dx", "=", 
+   FractionBox[
+    RowBox[{"(", 
+     RowBox[{
+      SubscriptBox["x", "1"], "-", 
+      SubscriptBox["x", "0"]}], ")"}], 
+    SubscriptBox["x", "N"]]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"eq", "=", 
+   RowBox[{
+    RowBox[{
+     RowBox[{
+      RowBox[{"y", "'"}], "[", "x", "]"}], "+", 
+     RowBox[{"y", "[", "x", "]"}], "-", 
+     RowBox[{"2", "x"}]}], "\[Equal]", "0"}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{
+    SubscriptBox["y", "0"], "=", "0"}], ";"}], 
+  "\[IndentingNewLine]"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"t", "=", 
+   RowBox[{"{", 
+    RowBox[{"{", 
+     RowBox[{
+      SubscriptBox["x", "0"], ",", 
+      SubscriptBox["y", "0"]}], "}"}], "}"}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{"For", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"i", "=", "0"}], ";", 
+    RowBox[{
+     SubscriptBox["x", "n"], "=", 
+     SubscriptBox["x", "0"]}], ";", 
+    RowBox[{
+     SubscriptBox["y", "n"], "=", 
+     SubscriptBox["y", "0"]}]}], ",", 
+   RowBox[{"i", "<", 
+    SubscriptBox["x", "N"]}], ",", 
+   RowBox[{"i", "++"}], ",", 
+   RowBox[{
+    RowBox[{
+     SubscriptBox["y", "n"], "=", 
+     RowBox[{"N", "[", 
+      RowBox[{
+       SubscriptBox["y", "n"], "+", 
+       RowBox[{"dx", "*", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"2", 
+           SubscriptBox["x", "n"]}], "-", 
+          SubscriptBox["y", "n"]}], ")"}]}]}], "]"}]}], ";", 
+    RowBox[{
+     SubscriptBox["x", "n"], "=", 
+     RowBox[{"N", "[", 
+      RowBox[{
+       SubscriptBox["x", "n"], "+", "dx"}], "]"}]}], ";", 
+    RowBox[{"t", "=", 
+     RowBox[{"Append", "[", 
+      RowBox[{"t", ",", 
+       RowBox[{"{", 
+        RowBox[{
+         SubscriptBox["x", "n"], ",", 
+         SubscriptBox["y", "n"]}], "}"}]}], "]"}]}]}]}], 
+  "]"}], "\[IndentingNewLine]", 
+ RowBox[{"gn", "=", 
+  RowBox[{"ListLinePlot", "[", 
+   RowBox[{"t", ",", 
+    RowBox[{"Mesh", "\[Rule]", "All"}], ",", 
+    RowBox[{"PlotStyle", "\[Rule]", "Red"}]}], "]"}]}]}], "Input",
+ CellChangeTimes->{{3.507186101313278*^9, 3.5071862982175407`*^9}, {
+   3.5071863310334177`*^9, 3.507186536942195*^9}, {3.507186600107808*^9, 
+   3.5071866275553775`*^9}, {3.5071867762828846`*^9, 3.5071867985581584`*^9}, 
+   3.5071869876679745`*^9, 3.5071872403334265`*^9, 3.507187284201936*^9}],
+
+Cell[BoxData[{
+ RowBox[{"DSolve", "[", 
+  RowBox[{"eq", ",", 
+   RowBox[{"y", "[", "x", "]"}], ",", "x"}], "]"}], "\[IndentingNewLine]", 
+ RowBox[{"DSolve", "[", 
+  RowBox[{
+   RowBox[{"{", 
+    RowBox[{"eq", ",", 
+     RowBox[{
+      RowBox[{"y", "[", 
+       SubscriptBox["x", "0"], "]"}], "\[Equal]", 
+      SubscriptBox["y", "0"]}]}], "}"}], ",", 
+   RowBox[{"y", "[", "x", "]"}], ",", "x"}], "]"}], "\[IndentingNewLine]", 
+ RowBox[{"ys", "=", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"%", "[", 
+     RowBox[{"[", "1", "]"}], "]"}], "[", 
+    RowBox[{"[", "1", "]"}], "]"}], "[", 
+   RowBox[{"[", "2", "]"}], "]"}]}], "\[IndentingNewLine]", 
+ RowBox[{"gs", "=", 
+  RowBox[{"Plot", "[", 
+   RowBox[{"ys", ",", 
+    RowBox[{"{", 
+     RowBox[{"x", ",", 
+      SubscriptBox["x", "0"], ",", 
+      SubscriptBox["x", "1"]}], "}"}], ",", 
+    RowBox[{"Mesh", "\[Rule]", "All"}], ",", 
+    RowBox[{"PlotStyle", "\[Rule]", "Blue"}]}], "]"}]}]}], "Input",
+ CellChangeTimes->{{3.507186634327765*^9, 3.507186732387374*^9}, {
+  3.507187179318937*^9, 3.5071871794239426`*^9}}],
+
+Cell[BoxData[{
+ RowBox[{"NDSolve", "[", 
+  RowBox[{
+   RowBox[{"{", 
+    RowBox[{"eq", ",", 
+     RowBox[{
+      RowBox[{"y", "[", 
+       SubscriptBox["x", "0"], "]"}], "\[Equal]", 
+      SubscriptBox["y", "0"]}]}], "}"}], ",", "y", ",", 
+   RowBox[{"{", 
+    RowBox[{"x", ",", 
+     SubscriptBox["x", "0"], ",", 
+     SubscriptBox["x", "1"]}], "}"}]}], "]"}], "\[IndentingNewLine]", 
+ RowBox[{"gnm", "=", 
+  RowBox[{"Plot", "[", 
+   RowBox[{
+    RowBox[{"Evaluate", "[", 
+     RowBox[{
+      RowBox[{"y", "[", "x", "]"}], "/.", "%"}], "]"}], ",", 
+    RowBox[{"{", 
+     RowBox[{"x", ",", 
+      SubscriptBox["x", "0"], ",", 
+      SubscriptBox["x", "1"]}], "}"}], ",", 
+    RowBox[{"Mesh", "\[Rule]", "All"}], ",", 
+    RowBox[{"PlotStyle", "\[Rule]", "Green"}]}], "]"}]}]}], "Input",
+ CellChangeTimes->{{3.5071868239046082`*^9, 3.507186911911642*^9}}],
+
+Cell[BoxData[{
+ RowBox[{"Show", "[", 
+  RowBox[{"gs", ",", "gn", ",", 
+   RowBox[{"PlotRange", "\[Rule]", "All"}]}], "]"}], "\[IndentingNewLine]", 
+ RowBox[{"Show", "[", 
+  RowBox[{"gnm", ",", "gn", ",", 
+   RowBox[{"PlotRange", "\[Rule]", "All"}]}], "]"}]}], "Input",
+ CellChangeTimes->{{3.5071869484427314`*^9, 3.507186979084484*^9}}]
+},
+WindowSize->{610, 505},
+WindowMargins->{{0, Automatic}, {Automatic, 0}},
+FrontEndVersion->"7.0 for Microsoft Windows (64-bit) (November 10, 2008)",
+StyleDefinitions->"Default.nb"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[545, 20, 2640, 85, 250, "Input"],
+Cell[3188, 107, 1062, 30, 92, "Input"],
+Cell[4253, 139, 855, 25, 52, "Input"],
+Cell[5111, 166, 336, 7, 52, "Input"]
+}
+]
+*)
+
+(* End of internal cache information *)
