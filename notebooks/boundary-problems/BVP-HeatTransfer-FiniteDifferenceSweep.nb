@@ -1,0 +1,378 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 8.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       157,          7]
+NotebookDataLength[     11893,        368]
+NotebookOptionsPosition[     10726,        324]
+NotebookOutlinePosition[     11153,        340]
+CellTagsIndexPosition[     11110,        337]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[TextData[StyleBox["\:0420\:0435\:0448\:0435\:043d\:0438\:0435 \:0434\
+\:0432\:0443\:0445\:0442\:043e\:0447\:0435\:0447\:043d\:044b\:0445 \:043a\
+\:0440\:0430\:0435\:0432\:044b\:0445 \:0437\:0430\:0434\:0430\:0447 \:043c\
+\:0435\:0442\:043e\:0434\:043e\:043c \:043a\:043e\:043d\:0435\:0447\:043d\
+\:043e-\:0440\:0430\:0437\:043d\:043e\:0441\:0442\:043d\:043e\:0439 \:0441\
+\:043a\:0430\:043b\:044f\:0440\:043d\:043e\:0439 \:043f\:0440\:043e\:0433\
+\:043e\:043d\:043a\:0438",
+ FontSize->24]], "Title",
+ CellChangeTimes->{{3.509627518003166*^9, 3.509627541594515*^9}}],
+
+Cell[TextData[StyleBox["\:041f\:0435\:0440\:0435\:043d\:043e\:0441 \:0442\
+\:0435\:043f\:043b\:0430 \:0432 \:0441\:0442\:0435\:0440\:0436\:043d\:0435 \
+\:0441 \:0442\:0435\:043f\:043b\:043e\:0438\:0437\:043b\:043e\:0438\:0440\
+\:043e\:0432\:0430\:043d\:043d\:044b\:043c\:0438 \:0441\:0442\:0435\:043d\
+\:043a\:0430\:043c\:0438",
+ FontSize->18]], "Subtitle",
+ CellChangeTimes->{{3.5096275653908763`*^9, 3.5096275764255075`*^9}}],
+
+Cell[CellGroupData[{
+
+Cell["\:0420\:0435\:0448\:0435\:043d\:0438\:0435 \:043c\:0435\:0442\:043e\
+\:0434\:043e\:043c \:041a\:0420\:0421\:041f", "Section",
+ CellChangeTimes->{{3.5096276563630795`*^9, 3.50962766440654*^9}}],
+
+Cell[CellGroupData[{
+
+Cell["\:0418\:0441\:0445\:043e\:0434\:043d\:044b\:0435 \:0434\:0430\:043d\
+\:043d\:044b\:0435", "Subsection",
+ CellChangeTimes->{{3.509627670739902*^9, 3.509627674345108*^9}}],
+
+Cell[BoxData[{
+ RowBox[{"xL", "=", "2"}], "\[IndentingNewLine]", 
+ RowBox[{"xR", "=", "10"}], "\[IndentingNewLine]", 
+ RowBox[{"xN", "=", "20"}], "\[IndentingNewLine]", 
+ RowBox[{"KF", "=", "1"}], "\[IndentingNewLine]", 
+ RowBox[{
+  SubscriptBox["T", "B"], "=", "8"}], "\[IndentingNewLine]", 
+ RowBox[{"dx", "=", 
+  RowBox[{"N", "[", 
+   FractionBox[
+    RowBox[{"xR", "-", "xL"}], "xN"], "]"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"ai", "[", "x_", "]"}], ":=", 
+  RowBox[{"-", "KF"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"bi", "[", "x_", "]"}], ":=", 
+  RowBox[{"2", "KF"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"ci", "[", "x_", "]"}], ":=", 
+  RowBox[{"-", "KF"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"fi", "[", "x_", "]"}], ":=", "0"}], "\[IndentingNewLine]", 
+ RowBox[{"b1", "=", 
+  RowBox[{"-", "1"}]}], "\[IndentingNewLine]", 
+ RowBox[{"c1", "=", "0"}], "\[IndentingNewLine]", 
+ RowBox[{"f1", "=", 
+  RowBox[{"-", 
+   SubscriptBox["T", "B"]}]}], "\[IndentingNewLine]", 
+ RowBox[{"aN", "=", "KF"}], "\[IndentingNewLine]", 
+ RowBox[{"bN", "=", 
+  RowBox[{"-", "KF"}]}], "\[IndentingNewLine]", 
+ RowBox[{"fN", "=", 
+  RowBox[{
+   RowBox[{"-", "3.5"}], "*", "dx"}]}], "\[IndentingNewLine]"}], "Input",
+ CellChangeTimes->{{3.5096277045118337`*^9, 3.5096277319744043`*^9}, 
+   3.509627796324085*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["\:0421\:043e\:0437\:0434\:0430\:043d\:0438\:0435 \:043f\:0443\:0441\
+\:0442\:044b\:0445 \:043c\:0430\:0441\:0441\:0438\:0432\:043e\:0432", \
+"Subsection",
+ CellChangeTimes->{{3.5096277426760163`*^9, 3.5096277538316545`*^9}}],
+
+Cell[BoxData[{
+ RowBox[{"L", "=", 
+  RowBox[{"ConstantArray", "[", 
+   RowBox[{"0", ",", 
+    RowBox[{"xN", "-", "1"}]}], "]"}]}], "\[IndentingNewLine]", 
+ RowBox[{"K", "=", 
+  RowBox[{"ConstantArray", "[", 
+   RowBox[{"0", ",", 
+    RowBox[{"xN", "-", "1"}]}], "]"}]}], "\[IndentingNewLine]", 
+ RowBox[{"ux", "=", 
+  RowBox[{"ConstantArray", "[", 
+   RowBox[{"0", ",", 
+    RowBox[{"{", 
+     RowBox[{"xN", ",", "2"}], "}"}]}], 
+   "]"}]}], "\[IndentingNewLine]"}], "Input",
+ CellChangeTimes->{{3.509627772348714*^9, 3.5096278074887238`*^9}}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["\:041f\:0440\:044f\:043c\:0430\:044f \:043f\:0440\:043e\:0433\:043e\
+\:043d\:043a\:0430", "Subsection",
+ CellChangeTimes->{{3.5096277932619095`*^9, 3.5096278038855176`*^9}}],
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"L", "[", 
+   RowBox[{"[", "1", "]"}], "]"}], "=", 
+  RowBox[{"N", "[", 
+   FractionBox[
+    RowBox[{"-", "c1"}], "b1"], "]"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"K", "[", 
+   RowBox[{"[", "1", "]"}], "]"}], "=", 
+  RowBox[{"N", "[", 
+   FractionBox[
+    RowBox[{"-", "f1"}], "b1"], "]"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"ux", "[", 
+   RowBox[{"[", 
+    RowBox[{"1", ",", "1"}], "]"}], "]"}], "=", "xL"}], "\[IndentingNewLine]", 
+ RowBox[{"For", "[", 
+  RowBox[{
+   RowBox[{"i", "=", "2"}], ",", 
+   RowBox[{"i", "<", "xN"}], ",", 
+   RowBox[{"i", "++"}], ",", "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"x", "=", 
+     RowBox[{"xL", "+", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{"i", "-", "1"}], ")"}], "*", "dx"}]}]}], ";", 
+    "\[IndentingNewLine]", 
+    RowBox[{
+     RowBox[{"ux", "[", 
+      RowBox[{"[", 
+       RowBox[{"i", ",", "1"}], "]"}], "]"}], "=", "x"}], ";", 
+    "\[IndentingNewLine]", 
+    RowBox[{"a", "=", 
+     RowBox[{"ai", "[", "x", "]"}]}], ";", "\[IndentingNewLine]", 
+    RowBox[{"b", "=", 
+     RowBox[{"bi", "[", "x", "]"}]}], ";", "\[IndentingNewLine]", 
+    RowBox[{"c", "=", 
+     RowBox[{"ci", "[", "x", "]"}]}], ";", "\[IndentingNewLine]", 
+    RowBox[{"f", "=", 
+     RowBox[{"fi", "[", "x", "]"}]}], ";", "\[IndentingNewLine]", 
+    RowBox[{"tmp", "=", 
+     RowBox[{"N", "[", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"a", "*", 
+         RowBox[{"L", "[", 
+          RowBox[{"[", 
+           RowBox[{"i", "-", "1"}], "]"}], "]"}]}], "+", "b"}], ")"}], 
+      "]"}]}], ";", "\[IndentingNewLine]", 
+    RowBox[{
+     RowBox[{"L", "[", 
+      RowBox[{"[", "i", "]"}], "]"}], "=", 
+     RowBox[{"N", "[", 
+      RowBox[{"-", 
+       FractionBox["c", "tmp"]}], "]"}]}], ";", "\[IndentingNewLine]", 
+    RowBox[{
+     RowBox[{"K", "[", 
+      RowBox[{"[", "i", "]"}], "]"}], "=", 
+     RowBox[{"N", "[", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{"f", "-", 
+         RowBox[{"K", "[", 
+          RowBox[{"[", 
+           RowBox[{"i", "-", "1"}], "]"}], "]"}]}], ")"}], 
+       FractionBox["a", "tmp"]}], "]"}]}], ";"}]}], 
+  "]"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"ux", "[", 
+   RowBox[{"[", 
+    RowBox[{"xN", ",", "1"}], "]"}], "]"}], "=", 
+  "xR"}], "\[IndentingNewLine]"}], "Input",
+ CellChangeTimes->{{3.509627786071499*^9, 3.5096277860844994`*^9}, {
+  3.5096278204234633`*^9, 3.5096278275948734`*^9}}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["\:041e\:0431\:0440\:0430\:0442\:043d\:0430\:044f \:043f\:0440\:043e\
+\:0433\:043e\:043d\:043a\:0430", "Subsection",
+ CellChangeTimes->{{3.509627830293028*^9, 3.509627834215252*^9}}],
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"ux", "[", 
+   RowBox[{"[", 
+    RowBox[{"xN", ",", "2"}], "]"}], "]"}], "=", 
+  RowBox[{"N", "[", 
+   FractionBox[
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"-", "aN"}], "*", 
+       RowBox[{"K", "[", 
+        RowBox[{"[", 
+         RowBox[{"xN", "-", "1"}], "]"}], "]"}]}], "+", "fN"}], ")"}], 
+    RowBox[{"bN", "+", 
+     RowBox[{"aN", "*", 
+      RowBox[{"L", "[", 
+       RowBox[{"[", 
+        RowBox[{"xN", "-", "1"}], "]"}], "]"}]}]}]], 
+   "]"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"For", "[", 
+   RowBox[{
+    RowBox[{"i", "=", 
+     RowBox[{"xN", "-", "1"}]}], ",", 
+    RowBox[{"i", "\[GreaterEqual]", "1"}], ",", 
+    RowBox[{"i", "--"}], ",", "\[IndentingNewLine]", 
+    RowBox[{
+     RowBox[{
+      RowBox[{"ux", "[", 
+       RowBox[{"[", 
+        RowBox[{"i", ",", "2"}], "]"}], "]"}], "=", 
+      RowBox[{"N", "[", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"L", "[", 
+          RowBox[{"[", "i", "]"}], "]"}], 
+         RowBox[{"ux", "[", 
+          RowBox[{"[", 
+           RowBox[{
+            RowBox[{"i", "+", "1"}], ",", "2"}], "]"}], "]"}]}], "+", 
+        RowBox[{"K", "[", 
+         RowBox[{"[", "i", "]"}], "]"}]}], "]"}]}], ";"}]}], "]"}], 
+  ";"}], "\[IndentingNewLine]", 
+ RowBox[{"gn", "=", 
+  RowBox[{"ListLinePlot", "[", 
+   RowBox[{"ux", ",", 
+    RowBox[{"Mesh", "\[Rule]", "All"}], ",", 
+    RowBox[{"PlotStyle", "\[Rule]", "Red"}], ",", 
+    RowBox[{"AxesLabel", "\[Rule]", 
+     RowBox[{"{", 
+      RowBox[{"\"\<x\>\"", ",", "\"\<u(x)\>\""}], "}"}]}]}], 
+   "]"}]}], "\[IndentingNewLine]", "ux"}], "Input"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["\:0427\:0438\:0441\:043b\:0435\:043d\:043d\:043e\:0435 \:0440\:0435\
+\:0448\:0435\:043d\:0438\:0435", "Section",
+ CellChangeTimes->{{3.5096278610027847`*^9, 3.5096278634369235`*^9}}],
+
+Cell[BoxData[{
+ RowBox[{"x", "=."}], "\[IndentingNewLine]", 
+ RowBox[{"u", "=."}], "\[IndentingNewLine]", 
+ RowBox[{"NDSolve", "[", 
+  RowBox[{
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{
+      RowBox[{"KF", "*", 
+       RowBox[{
+        RowBox[{"u", "''"}], "[", "x", "]"}]}], "\[Equal]", "0"}], ",", 
+     "\[IndentingNewLine]", 
+     RowBox[{
+      RowBox[{"u", "[", "xL", "]"}], "\[Equal]", 
+      SubscriptBox["T", "B"]}], ",", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"KF", "*", 
+        RowBox[{
+         RowBox[{"u", "'"}], "[", "xR", "]"}]}], "+", "3.5"}], "\[Equal]", 
+      "0"}]}], "}"}], ",", "u", ",", 
+   RowBox[{"{", 
+    RowBox[{"x", ",", "xL", ",", "xR"}], "}"}]}], 
+  "]"}], "\[IndentingNewLine]", 
+ RowBox[{"gnm", "=", 
+  RowBox[{"Plot", "[", 
+   RowBox[{
+    RowBox[{"Evaluate", "[", 
+     RowBox[{
+      RowBox[{"-", 
+       RowBox[{"u", "[", "x", "]"}]}], "/.", "%"}], "]"}], ",", 
+    RowBox[{"{", 
+     RowBox[{"x", ",", "xL", ",", "xR"}], "}"}], ",", 
+    RowBox[{"PlotRange", "\[Rule]", "All"}], ",", 
+    RowBox[{"Mesh", "\[Rule]", "All"}], ",", "\[IndentingNewLine]", 
+    RowBox[{"PlotStyle", "\[Rule]", "Green"}], ",", 
+    RowBox[{"AxesLabel", "\[Rule]", 
+     RowBox[{"{", 
+      RowBox[{"\"\<x\>\"", ",", "\"\<u(x)\>\""}], "}"}]}]}], 
+   "]"}]}]}], "Input",
+ CellChangeTimes->{{3.509627871313374*^9, 3.509627883062046*^9}}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["\:0421\:0440\:0430\:0432\:043d\:0435\:043d\:0438\:0435 \:0440\:0435\
+\:0437\:0443\:043b\:044c\:0442\:0430\:0442\:043e\:0432", "Section",
+ CellChangeTimes->{{3.5096279057463436`*^9, 3.509627910113593*^9}}],
+
+Cell[BoxData[
+ RowBox[{"Show", "[", 
+  RowBox[{"gnm", ",", "gn", ",", 
+   RowBox[{"PlotRange", "\[Rule]", "All"}]}], "]"}]], "Input",
+ CellChangeTimes->{3.5096279256944847`*^9}]
+}, Open  ]]
+}, Open  ]]
+},
+WindowSize->{707, 504},
+WindowMargins->{{321, Automatic}, {Automatic, 64}},
+FrontEndVersion->"8.0 for Microsoft Windows (64-bit) (November 7, 2010)",
+StyleDefinitions->FrontEnd`FileName[{"Report"}, "AutomatedReport.nb", 
+  CharacterEncoding -> "WindowsCyrillic"]
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[579, 22, 570, 8, 99, "Title"],
+Cell[1152, 32, 427, 6, 23, "Subtitle"],
+Cell[CellGroupData[{
+Cell[1604, 42, 198, 2, 70, "Section"],
+Cell[CellGroupData[{
+Cell[1827, 48, 175, 2, 32, "Subsection"],
+Cell[2005, 52, 1338, 35, 360, "Input"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[3380, 92, 230, 3, 32, "Subsection"],
+Cell[3613, 97, 543, 15, 84, "Input"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4193, 117, 179, 2, 32, "Subsection"],
+Cell[4375, 121, 2450, 75, 375, InheritFromParent]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[6862, 201, 187, 2, 32, "Subsection"],
+Cell[7052, 205, 1618, 52, 122, "Input"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[8719, 263, 188, 2, 70, "Section"],
+Cell[8910, 267, 1361, 40, 124, "Input"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[10308, 312, 210, 2, 70, "Section"],
+Cell[10521, 316, 177, 4, 23, "Input"]
+}, Open  ]]
+}, Open  ]]
+}
+]
+*)
+
+(* End of internal cache information *)
+
